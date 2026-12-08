@@ -94,8 +94,8 @@ export const SiteLayout = () => {
         <Route path="/founder" element={<Founder />} />
         <Route path="/leaddeveloper" element={<Navigate to="/founder" replace />} />
         <Route path="/tester" element={<CoFounder />} />
-        <Route path="/developer" element={<Coo />} />
-        <Route path="/seo-specialist" element={<SeoSpecialist />} />
+        <Route path="/cofounder" element={<Coo />} />
+        <Route path="/designer" element={<SeoSpecialist />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />

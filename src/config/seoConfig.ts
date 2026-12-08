@@ -50,13 +50,13 @@ export const pageMetadata = {
       "Meet Rishikesh Ragav, tester at ATEXRA, with a focus on software testing and helping improve website quality.",
   },
   developer: {
-    path: "/developer",
+    path: "/cofounder",
     title: "Deepak | ATEXRA Co-Founder",
     description:
       "Meet Deepak, co-founder of ATEXRA, and learn about his interests in development and building digital experiences.",
   },
   seoSpecialist: {
-    path: "/seo-specialist",
+    path: "/designer",
     title: "SEO Specialist | ATEXRA",
     description:
       "Learn how ATEXRA considers technical SEO, on-page improvements and useful content as part of website development projects.",

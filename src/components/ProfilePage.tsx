@@ -65,7 +65,7 @@ const ProfilePage = ({
                   {role}
                 </p>
                 <p className="whitespace-nowrap font-heading text-sm font-bold text-foreground md:text-base">
-                  {name} of ATEXRA
+                  {name} 
                 </p>
               </div>
             </div>

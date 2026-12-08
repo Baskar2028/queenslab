@@ -12,7 +12,7 @@
     { "source": "/contact", "destination": "/contact/index.html" },
     { "source": "/founder", "destination": "/founder/index.html" },
     { "source": "/tester", "destination": "/tester/index.html" },
-    { "source": "/developer", "destination": "/developer/index.html" },
-    { "source": "/seo-specialist", "destination": "/seo-specialist/index.html" }
+    { "source": "/cofounder", "destination": "/cofounder/index.html" },
+    { "source": "/designer", "destination": "/designer/index.html" }
   ]
 }
